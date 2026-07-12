@@ -1,0 +1,7 @@
+D:\sandbox\FileValidation\FileValidation\obj\Debug\FileValidation.csproj.AssemblyReference.cache
+D:\sandbox\FileValidation\FileValidation\obj\Debug\FileValidation.csproj.CoreCompileInputs.cache
+D:\sandbox\FileValidation\FileValidation\bin\Debug\FileValidation.exe.config
+D:\sandbox\FileValidation\FileValidation\bin\Debug\FileValidation.exe
+D:\sandbox\FileValidation\FileValidation\bin\Debug\FileValidation.pdb
+D:\sandbox\FileValidation\FileValidation\obj\Debug\FileValidation.exe
+D:\sandbox\FileValidation\FileValidation\obj\Debug\FileValidation.pdb

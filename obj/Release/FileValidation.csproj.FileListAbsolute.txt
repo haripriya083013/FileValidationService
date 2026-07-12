@@ -1,0 +1,14 @@
+D:\sandbox\FileValidation\FileValidation\bin\Release\FileValidation.exe.config
+D:\sandbox\FileValidation\FileValidation\bin\Release\FileValidation.exe
+D:\sandbox\FileValidation\FileValidation\bin\Release\FileValidation.pdb
+D:\sandbox\FileValidation\FileValidation\obj\Release\FileValidation.csproj.AssemblyReference.cache
+D:\sandbox\FileValidation\FileValidation\obj\Release\FileValidation.csproj.CoreCompileInputs.cache
+D:\sandbox\FileValidation\FileValidation\obj\Release\FileValidation.exe
+D:\sandbox\FileValidation\FileValidation\obj\Release\FileValidation.pdb
+D:\sandbox\FileValidationService\bin\Release\FileValidation.exe.config
+D:\sandbox\FileValidationService\bin\Release\FileValidation.exe
+D:\sandbox\FileValidationService\bin\Release\FileValidation.pdb
+D:\sandbox\FileValidationService\obj\Release\FileValidation.csproj.AssemblyReference.cache
+D:\sandbox\FileValidationService\obj\Release\FileValidation.csproj.CoreCompileInputs.cache
+D:\sandbox\FileValidationService\obj\Release\FileValidation.exe
+D:\sandbox\FileValidationService\obj\Release\FileValidation.pdb
